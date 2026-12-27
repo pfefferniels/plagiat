@@ -13,7 +13,7 @@ export const CHECKLISTE = [
   { text: "Was ich nur aus zweiter Hand kenne, steht mit „zit. nach“ da.", uebungen: ["w-zitnach"] },
   { text: "Alles im Literaturverzeichnis habe ich benutzt, und alles Benutzte steht im Literaturverzeichnis.", uebungen: ["k-blindzitat"] },
   { text: "Unstrittiges Fachwissen steht ohne Nachweis da. Wo ich unsicher war, habe ich einen gesetzt.", uebungen: ["w-urauffuehrung"] },
-  { text: "Eigene Beobachtungen am Notentext haben Taktangaben und eine Notenausgabe.", uebungen: ["w-analyse"] },
+  { text: "Eigene Beobachtungen am Notentext lassen sich nachprüfen: Die Notenausgabe ist genannt, und Takte stehen da, wo man die Stelle sonst suchen müsste.", uebungen: ["w-analyse"] },
   { text: "Unter jeder Abbildung nach fremden Daten oder Vorlagen steht „Eigene Darstellung nach …“ mit Nachweis.", uebungen: ["p-tempokurve"] },
   { text: "In meinen Notizen sind Zitat, Zusammenfassung und eigene Idee getrennt, jeweils mit Seite.", uebungen: ["p-exzerpt"] },
   { text: "Kein Nachweis ist geraten. Was ich nicht belegen konnte, habe ich gestrichen.", uebungen: ["p-herkunft"] },

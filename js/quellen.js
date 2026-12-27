@@ -63,6 +63,12 @@ export const QUELLEN = {
     kurz: "Spitta, „Schumann, Robert“",
     verzeichnis: `Spitta, Philipp, Art. „Schumann, Robert“, in: <i>A Dictionary of Music and Musicians</i>, hrsg. von George Grove, Bd. 3, London 1883, S. 384–421. [Eingesehen als Transkription auf Wikisource.]`,
   },
+  traeumerei: {
+    gruppe: "quellen",
+    voll: `Robert Schumann, „Träumerei“, in: <i>Kinderszenen</i> op. 15, digitale Edition mit Harmonieanalyse, hrsg. von Johannes Hentschel u. a., Version 2.3, ${link("https://github.com/DCMLab/schumann_kinderszenen")}, ${ABRUF}`,
+    kurz: "Schumann, „Träumerei“",
+    verzeichnis: `Schumann, Robert, „Träumerei“, in: <i>Kinderszenen</i> op. 15, digitale Edition mit Harmonieanalyse, hrsg. von Johannes Hentschel u. a., Version 2.3, ${link("https://github.com/DCMLab/schumann_kinderszenen")}, ${ABRUF}.`,
+  },
   verfahrensordnung: {
     gruppe: "literatur",
     voll: `„Verfahrensordnung der Eberhard Karls Universität Tübingen zum Umgang mit Fehlverhalten in der Wissenschaft (Neufassung)“, in: <i>Amtliche Bekanntmachungen der Universität Tübingen</i> 14 (2023), S. 194 ff.`,

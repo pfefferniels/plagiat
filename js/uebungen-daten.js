@@ -322,10 +322,11 @@ const werkstatt = [
   },
   {
     id: "w-analyse", art: "wahl",
-    frage: `${GENOVEVA} „Die Ouvertüre beginnt in c-Moll und endet in C-Dur.“ Das hast du selbst in der Partitur gesehen.`,
+    frage: `In einer Hausarbeit über Schumanns <i>Träumerei</i> steht: „Das hohe a² harmonisiert Schumann gegen Ende anders als beim ersten Mal.“ Das hast du selbst in den Noten gesehen.`,
     optionen: auswahl(NACHWEISARTEN, "Taktangabe und Notenausgabe"),
     hinweis: "Du zitierst niemanden. Wie kann eine Leserin die Beobachtung trotzdem nachprüfen?",
-    erklaerung: "<p>Eigene Analyse braucht keinen Literaturnachweis, aber sie hat eine Grundlage: den Notentext. Nenne Takte und Ausgabe. Hast du die Beobachtung dagegen in einem Aufsatz gelesen und in den Noten nur bestätigt gefunden, gehört auch der Aufsatz in die Fußnote.</p>",
+    erklaerung: "<p>Eigene Analyse braucht keinen Literaturnachweis, aber sie hat eine Grundlage: den Notentext. Hier geht es um T. 6 (A-Dur-Septakkord) und T. 22 (G-Dur-Septakkord mit None), und die müsste eine Leserin sonst suchen. Überflüssig ist die Taktangabe, wenn die Stelle ohnehin klar ist, etwa bei „Das Stück beginnt in F-Dur“. Hast du die Beobachtung dagegen in einem Aufsatz gelesen und in den Noten nur bestätigt gefunden, gehört auch der Aufsatz in die Fußnote.</p>",
+    belege: [["traeumerei", "T. 6 und 22"]],
   },
   {
     id: "w-erstnachweis", art: "wahl",
