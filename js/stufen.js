@@ -36,7 +36,7 @@ export const STUFENFOLGE = [
     fazit: "Die Grenze zwischen Fachwissen und fremder Leistung ist oft eine Frage des Urteils. Genau deshalb hilft im Zweifel ein Nachweis.",
   },
   {
-    id: "werkstatt", titel: "Probieren",
+    id: "werkstatt", titel: "Üben",
     einleitung: "<p>Entscheide, was einen Nachweis braucht, wähle die passende Fußnote nach Gardner und Springfeld und schreibe am Ende selbst eine Paraphrase.</p>",
     fazit: "Vollständiger Nachweis beim ersten Mal, danach Kurztitel. „Zit. nach“, wenn du das Original nicht gesehen hast.",
   },
