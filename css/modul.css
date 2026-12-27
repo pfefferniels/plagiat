@@ -1,0 +1,120 @@
+:root {
+  --tinte: #111827;
+  --rand: #e5e7eb;
+  --flaeche: #f3f4f6;
+  --marker: #fde047;
+  --richtig: #15803d;
+  --falsch: #b91c1c;
+  --tuebingen: #a51e37;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: var(--tinte);
+  font: 1.0625rem/1.55 "Zwo Pro", "Zwo OT", "Zwo", "Helvetica Neue", Arial, sans-serif;
+}
+
+a { color: inherit; text-underline-offset: 0.15em; }
+:focus-visible { outline: 2px solid var(--tinte); outline-offset: 2px; }
+h1:focus { outline: none; }
+
+#stufen {
+  display: flex;
+  gap: 0.25rem;
+  overflow-x: auto;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid var(--rand);
+}
+#stufen a { padding: 0.35rem 0.65rem; border-radius: 6px; text-decoration: none; white-space: nowrap; }
+#stufen a:hover { background: var(--flaeche); }
+#stufen a[aria-current] { background: var(--tinte); color: #ffffff; }
+.stand { margin-left: 0.4rem; font-size: 0.8rem; font-variant-numeric: tabular-nums; }
+
+main { max-width: 68rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+main > *, .uebung > *, .erklaerung > *, .einleitung > * { max-width: 44rem; }
+main > article, .uebung > .gegenueber, .uebung > .rueckmeldung, .erklaerung > .gegenueber { max-width: none; }
+
+h1 { font-size: 2rem; line-height: 1.2; margin: 0.5rem 0 1rem; }
+.nur-vorgelesen { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+h2 { font-size: 1.25rem; margin: 2rem 0 0.5rem; }
+.frage { font-size: 1.15rem; font-weight: 600; }
+.zaehler { margin: 2rem 0 0; }
+.stufenliste li { margin: 0.25rem 0; }
+
+.begriffe { display: grid; grid-template-columns: max-content 1fr; gap: 0.4rem 1.25rem; }
+.begriffe dt { font-weight: 600; }
+.begriffe dd { margin: 0; }
+
+.gegenueber { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: start; margin: 1rem 0; }
+.gegenueber .auszug { margin: 0; }
+.auszug { margin: 1rem 0; padding: 0.9rem 1.1rem; border: 1px solid var(--rand); border-radius: 8px; }
+.auszug figcaption { margin-bottom: 0.5rem; }
+.auszugstext { white-space: pre-line; }
+.auszugstext mark { background: none; color: inherit; }
+.markiert .auszugstext mark { background: var(--marker); }
+.fussnoten { margin-top: 0.8rem; padding-top: 0.5rem; border-top: 1px solid var(--rand); font-size: 0.9rem; }
+.fussnoten p { margin: 0.15rem 0; }
+sup { line-height: 0; font-size: 0.7em; }
+
+button, .knopf {
+  display: inline-block;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--tinte);
+  border-radius: 6px;
+  background: #ffffff;
+  color: var(--tinte);
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+button:hover:enabled, .knopf:hover { background: var(--flaeche); }
+button:disabled { cursor: default; border-color: var(--rand); }
+.haupt, .haupt:hover:enabled, .knopf.haupt:hover { background: var(--tinte); color: #ffffff; }
+.haupt:disabled { background: var(--flaeche); color: var(--tinte); }
+.leise { border-color: var(--rand); font-size: 0.95rem; }
+.leise[aria-pressed="true"] { background: var(--marker); }
+
+.optionen { display: grid; gap: 0.5rem; margin: 1rem 0; }
+.richtig, .richtig:disabled { border-color: var(--richtig); box-shadow: inset 4px 0 var(--richtig); font-weight: 600; }
+.falsch, .falsch:disabled { border-color: var(--falsch); text-decoration: line-through; }
+.gewaehlt:disabled { border-color: var(--tinte); box-shadow: inset 4px 0 var(--tinte); }
+
+.satz { font-size: 1.25rem; line-height: 1.9; }
+.wort { padding: 0 0.1rem; border: 0; border-bottom: 1px dashed var(--tinte); border-radius: 0; }
+.wort:disabled { border-bottom-color: transparent; }
+.wort.richtig { padding: 0 0.3rem; background: var(--marker); box-shadow: none; }
+
+.regler { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin: 1rem 0; }
+.regler input { flex: 1 1 14rem; accent-color: var(--tinte); }
+.regler output { min-width: 3.5rem; font-variant-numeric: tabular-nums; }
+
+textarea, .name input {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid var(--tinte);
+  border-radius: 6px;
+  color: inherit;
+  font: inherit;
+}
+.pruefliste { padding: 0; list-style: none; }
+.pruefliste .erfuellt { color: var(--richtig); }
+
+.erklaerung { margin: 1rem 0; padding: 0.25rem 1.1rem; border-left: 4px solid var(--tinte); }
+.urteil { font-weight: 600; }
+.fazit { margin-top: 2rem; padding: 0.9rem 1.1rem; border-radius: 8px; background: var(--tuebingen); color: #ffffff; }
+.quelle, .klein { font-size: 0.875rem; overflow-wrap: anywhere; }
+.blaettern { display: flex; gap: 0.75rem; margin-top: 2rem; }
+
+.verzeichnis { padding: 0; list-style: none; overflow-wrap: anywhere; }
+.verzeichnis li { margin: 0.6rem 0; padding-left: 1.5rem; text-indent: -1.5rem; }
+
+@media (max-width: 46rem) {
+  .gegenueber { grid-template-columns: 1fr; }
+  .begriffe { grid-template-columns: 1fr; gap: 0; }
+  .begriffe dd { margin-bottom: 0.7rem; }
+  h1 { font-size: 1.6rem; }
+}
