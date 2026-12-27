@@ -9,7 +9,7 @@ Lernmodul zum Erkennen und Vermeiden von Plagiaten für Studierende der Musikwis
 - `js/checkliste.js`: Punkte der Checkliste und die Aufgaben, die sie hervorheben
 - `js/pdf.js`, `js/helvetica.js`: erzeugen die Checkliste im Browser als PDF
 
-Online: https://pfefferniels.github.io/plagiate-erkennen/
+Online: https://pfefferniels.github.io/plagiat/
 
 Lokal ansehen: `python3 -m http.server`, dann `http://localhost:8000`. Tests: `npm test`.
 

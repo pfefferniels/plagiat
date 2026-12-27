@@ -1,5 +1,5 @@
 {
-  "name": "plagiat-lernmodul",
+  "name": "plagiat",
   "private": true,
   "type": "module",
   "scripts": { "test": "node --test" }
