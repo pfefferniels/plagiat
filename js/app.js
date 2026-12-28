@@ -33,7 +33,7 @@ const verweis = (ziel, text, klasse = "") => el("a", { href: `#${ziel}`, classNa
 
 const startseite = () => [
   ueberschrift("Plagiate erkennen und vermeiden"),
-  el("p", { textContent: "In einer wissenschaftlichen Arbeit soll an jeder Stelle erkennbar sein, wer spricht: man selbst, eine Quelle oder die Forschung. Die meisten Beispiele dieser Übung stammen aus Dissertationen, deren Autorinnen den Doktorgrad verloren haben, und aus einem Beschluss der Universität Frankfurt über die musikwissenschaftliche Dissertation von Mathias Döpfner." }),
+  el("p", { html: `In einer wissenschaftlichen Arbeit soll an jeder Stelle erkennbar sein, wer spricht: man selbst, eine Quelle oder die Forschung. Die meisten Beispiele dieser Übung stammen aus Dissertationen, deren Autorinnen den Doktorgrad verloren haben, und aus einem Beschluss der Universität Frankfurt über die musikwissenschaftliche Dissertation von <a href="https://de.wikipedia.org/wiki/Mathias_D%C3%B6pfner" target="_blank" rel="noopener">Mathias Döpfner</a>.` }),
   el("p", { textContent: "Die Übung besteht aus sechs Teilen:" }),
   el("ol", { className: "stufenliste" }, STUFENFOLGE.map(({ id, titel }) =>
     el("li", {}, el("a", { href: `#${id}`, textContent: titel })))),
