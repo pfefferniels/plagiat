@@ -90,6 +90,7 @@ const checklistenseite = () => [
   el("p", { textContent: "Für deine nächste Arbeit gibt es eine Checkliste als PDF. Sie richtet sich nach deinen Antworten: Was dir in den Aufgaben schwergefallen ist, steht oben. Am besten lädst du sie herunter, wenn du alle Teile bearbeitet hast." }),
   el("p", {}, knopf("Checkliste als PDF herunterladen", ladeCheckliste, "haupt")),
   neuBeginnen(),
+  el("nav", { className: "blaettern", attribute: { "aria-label": "Seiten" } }, verweis("nachweise", "Weiter", "haupt")),
 ];
 
 const quellenliste = (titel, eintraege) => [
