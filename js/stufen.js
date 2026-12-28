@@ -10,7 +10,7 @@ const FORMEN = `
     <dt>Bauernopfer</dt><dd>Die Vorlage wird für ein Detail genannt. Dass viel mehr aus ihr stammt, bleibt verborgen.</dd>
     <dt>Übersetzung ohne Nachweis</dt><dd>Ein fremdsprachiger Text wird übersetzt und als eigener ausgegeben.</dd>
   </dl>
-  <p>Nicht jeder dieser Fehler ist schon ein Plagiat. „Plagiat“ ist die Bewertung, der Fehler im Text ist der Befund. In der Verfahrensordnung der Universität Tübingen heißt es: „unbefugte Verwertung unter Anmaßung der Autorschaft“.</p>`;
+  <p>Nicht jeder dieser Fehler ist schon ein Plagiat. Plagiat ist die Bewertung, der Fehler im Text ist der Befund. In der Verfahrensordnung der Universität Tübingen heißt es: „unbefugte Verwertung unter Anmaßung der Autorschaft“.</p>`;
 
 export const STUFENFOLGE = [
   {
