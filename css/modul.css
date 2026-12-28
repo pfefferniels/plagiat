@@ -105,7 +105,7 @@ textarea, .name input {
 
 .erklaerung { margin: 1rem 0; padding: 0.25rem 1.1rem; border-left: 4px solid var(--tinte); }
 .urteil { font-weight: 600; }
-.fazit { margin-top: 2rem; padding: 0.9rem 1.1rem; border-radius: 8px; background: var(--tuebingen); color: #ffffff; }
+.fazit { margin-top: 2rem; padding: 0.9rem 1.1rem; border: 2px solid var(--tuebingen); border-radius: 8px; }
 .quelle, .klein { font-size: 0.875rem; overflow-wrap: anywhere; }
 .blaettern { display: flex; gap: 0.75rem; margin-top: 2rem; }
 
